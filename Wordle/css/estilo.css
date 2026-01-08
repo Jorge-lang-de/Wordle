@@ -1,0 +1,76 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f2f2f2;
+}
+
+#rejilla {
+  display: grid;
+  grid-template-columns: repeat(5, 50px);
+  grid-template-rows: repeat(6, 50px);
+  gap: 5px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+input {
+  width: 50px;
+  height: 50px;
+  text-transform: uppercase;
+  font-size: 24px;
+  text-align: center;
+  border: 2px solid #ccc;
+  background: white;
+}
+
+.correcto {
+  background: #6aaa64;
+  color: white;
+}
+
+.presente {
+  background: #c9b458;
+  color: white;
+}
+
+.incorrecto {
+  background: #787c7e;
+  color: white;
+}
+
+#mensaje {
+  height: 20px;
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+#nuevoJuego {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #6aaa64;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#teclado {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px; /* espacio entre filas */
+}
+
+.fila-teclas {
+  display: flex;
+  gap: 5px; /* espacio entre teclas */
+}
+
+.tecla {
+  padding: 10px 15px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #333;
+  background-color: #eee;
+  cursor: pointer;
+  text-transform: uppercase;
+}
